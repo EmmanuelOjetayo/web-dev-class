@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js Tutorials</title>
+
+</head>
+<body>
+   
+<button onclick="multipy(5, 12)"> Multipy My Number</button>
+
+<script>
+    // console.log("Sis Kemi developer");
+    // let carPrice = 200;
+    // let tyrePrice = 50;
+
+
+
+    // let totalPrice = carPrice + tyrePrice;
+
+    // console.log("Car Price is: " + carPrice);
+//     console.log("Tyre Price is: " + tyrePrice);
+// you cant know everything , byt try to know something inside evrythinbg
+//     console.log("Total Price is: " + totalPrice); 
+
+//    let greeting = "Hello!";
+// //     let firstName = "John";
+// //     let lastName = "Doe";       
+// //     let fullName = firstName + "  "+ lastName;
+// //     console.log(greeting + " "+ fullName);
+
+// //     let pupilClass = "Primary"; // This will cause an error
+// //     let pupilClassNumber = 5; // This will not cause an error
+// //    let pupilData = pupilClass + " " + pupilClassNumber;
+
+// //    typeof pupilClassNumber;
+// //    console.log(typeof pupilData);
+
+
+// //    let count = 10;
+// //     count = count + 5; 
+// //     console.log(count); 
+
+// // Boolean Data Type
+// // A boolean data type can only have two values: true or false  
+// //If
+
+// let isPresent = true; // This will not cause an error
+//     if (isPresent) {
+//         console.log("Hello World");
+//     } else {
+//         console.log("Goodbye World");
+//     }
+
+//  !isPresent ? console.log("Hello World") : console.log("Goodbye World");
+//     // == (Equal to) vs === (Strictly equal to)
+//     //=== Strictly equal to checks for both value and type
+
+//     // !true === false; // true
+
+//     let total = 11;
+//     if (total === 5) {
+//         console.log("Thanks for purchasing");
+//     }
+//     else if (total <= 15){
+//             console.log("Please make more purchase to get discount");
+//     }
+//     else {
+//         console.log("please make more purchase");
+//     }
+
+//     const temperature = 43;
+//     if(temperature < 20) {
+//         console.log("It's a cold day");
+//     } else if (temperature >= 20 && temperature <= 30) {
+//         console.log("It's a nice day");
+//     } else {
+//         console.log("It's a hot day");
+//     }   
+// // Ternary Operator     condition ? expr1 : expr2
+//     let number = 10;
+//     let result = (number % 2 === 0) ? "Even" : "Odd";
+//     console.log(result);
+
+
+
+
+
+// // alert();
+// // setTimeout()
+// // setInterval()
+// // DOMException()
+// // Date()
+// console.log(Date())
+
+
+// //User defined function
+// response();
+// function doorKnocking(){
+//     console.log("Knock Knock Knock");
+// } 
+
+
+// doorKnocking();
+// doorKnocking();
+// doorKnocking();
+
+// function response(){
+//     console.log("Please Wait")
+//     console.log("Who is it?")
+// }
+
+
+
+// response();
+
+
+
+
+
+// function greetPeople(name){
+//     console.log("Hello " + name);
+// }
+
+// greetPeople("Emmanuel ")
+
+
+
+// function greetUser(firstName, lastName){
+//     return ("Hello " + firstName + " " + lastName);
+// }
+
+// greetUser("Emmanuel", "Eze ");
+
+
+// function multipy(num1, num2){
+//     console.log( "Total " + num1 * num2);
+// }
+
+// multipy(5, 4);
+
+
+
+// function addNumber (a, b ){
+//     return a+b
+// }
+
+
+
+// console.log(addNumber(43, 67))
+// console.log(addNumber(2345367, 234))
+
+
+
+// function division (a, b ){
+//     return a/b
+// }
+
+
+// const divideNumber = function(a, b){
+//     return a/b
+// }
+
+// console.log(divideNumber(200, 3))
+
+
+
+// const divide = (a, b)=>a/b
+
+
+// console.log(divide(500, 100))
+
+
+// const greetMyFriends = (firstName, lastName) => "Hello " +  firstName + lastName
+
+// console.log(greetMyFriends("Joseph", " Ola"))
+
+// //Even and Odd number Checker
+// const evenNumberChecker = (userNumber)=> {
+//         //     if(userNumber % 2=== 0){
+//     //     console.log(userNumber +" is Even Number")
+//     // }else{
+//     //     console.log(userNumber +" is Odd Number")
+//     // }
+//     userNumber % 2===0 ? console.log(userNumber + "is Even Number") : console.log(userNumber + " is Odd Number")
+// }
+
+// evenNumberChecker(9)
+// evenNumberChecker(23456789)
+// evenNumberChecker(8765432)
+
+//Objects 
+
+// const car ={
+//     name: "Lexus",
+//     weight : 40,
+//     color:"Blue",
+//     model : 2025,
+//     isNew : false
+// }
+
+// console.log("My Car name is: " +car.name)
+// console.log("Car weight is: " + car.weight +"kg")
+// console.log("My car is new? " + car.isNew)
+
+
+// const freezer ={
+//     name : "Haier Thermocool",
+//     color: "Ash",
+//     height:"200cm",
+//     isEmpty: true,
+//     width: "300cm",
+//     isPlugged : false,
+//     section : 2,
+//     getPurewater: function(){
+//          console.log( this.isEmpty)
+//     },
+//     section1:{
+//         item1: "5Alive",
+//         item2: "Sachet Water"
+//     }
+// }
+
+
+// console.log("My freezer name: "+ freezer.name)
+// console.log(freezer.isEmpty)
+// console.log("My Frezeer section is: "+freezer.section)
+// console.log(`My freezeer color is ${freezer.color}`)
+// console.log(`   What do we have in our freezer? ${freezer.section1.item2}`)
+
+//Array [ ]
+
+ const toilet = ["Sponge", true, 4]
+ const cars = ["Toyota", "Camry", "Lexus", "Ferrai", "Benz", "Mitsubhi", "Corolla"]
+const person =[ "Johnson", "Emmanuel", hafsof={
+    age:0,
+    gender: "female",
+    favoriteFood : "Confirmed Nigeria Jollof Rice",
+    height: "6ft",
+    weight : "180kg"
+}]
+
+console.log(toilet)
+
+toilet.push("detergent") // .push() Add items to Array
+console.log(toilet)
+
+//toilet.splice(indexofnumbertoremove,   howmany)
+
+toilet.splice(1, 1) //
+
+console.log(toilet)
+
+toilet.pop() // Remove last item
+console.log(toilet)
+
+
+// Use of Index
+cars[0] ="Labourghini";
+cars[5] ="Bedford"
+console.log(cars)
+
+
+// cars.forEach(function(eachCar, index){
+//     console.log(`${index + 1} ${eachCar}`)
+// })
+
+cars.forEach((eachCar, index)=>console.log(`${index + 1} ${eachCar}`))
+
+
+// let cars1 = " Labourngini";
+
+</script>
+</body>
+</html>

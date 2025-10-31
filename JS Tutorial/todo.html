@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <input id="input" placeholder="Enter your todos...">
+    <input id="inputdate_time" type="datetime-local" placeholder="Date ">
+ 
+    <button onclick="addTodo()">Add Todo</button>
+    <div id="output"></div>
+
+    <div id="Completed">
+        <h3>Completed Task</h3>
+        <div id="showCompleted"></div>
+    </div>
+
+
+    <script>
+        let myTodoArray = JSON.parse(localStorage.getItem("saveMyTodoListFolder")) || []
+        let gatherMytodostogether = ""
+
+
+
+        function addTodo(){
+            let getInput = document.getElementById("input").value;
+            let getDate_Time = document.getElementById('inputdate_time').value;
+            let normalDate= new Date(getDate_Time) 
+            let myDate = normalDate.toLocaleDateString()
+            let myTime = convertTime(normalDate.toLocaleTimeString())
+
+            function convertTime(){
+                let hours = normalDate.getHours();
+                let minutes = normalDate.getMinutes();
+                let ampm = hours >= 12 ? 'PM' : 'AM';
+                hours = hours % 12;
+                hours = hours ? hours : 12; // the hour '0' should be '12'
+                minutes = minutes < 10 ? '0'+minutes : minutes;
+                let strTime = hours + ':' + minutes + ' ' + ampm;
+                return strTime;
+            }
+
+            const dayOfWeek = normalDate.toLocaleString('en-US', { weekday: 'long' });
+
+            myTodoArray.push({todoInput: getInput, date: myDate, time: myTime, day:dayOfWeek})
+
+           displayTodo()
+            localStorage.setItem("saveMyTodoListFolder", JSON.stringify(myTodoArray))
+        }
+
+
+
+        function displayTodo(){
+             myTodoArray.forEach((todoItems, serialNumber)=>{
+            gatherMytodostogether += `<div> ${serialNumber + 1}.</div>
+                                    <input type="checkbox" id="check-input" onchange="checkbox(${serialNumber})"/>
+                                    <div> ${todoItems.todoInput}</div> 
+                                    <div>${todoItems.date}</div>
+                                    <div> ${todoItems.time} </div>
+                                    <div>${todoItems.day}<div>
+                                    <button onclick="myTodoArray.splice(${serialNumber}, 1); displayTodo()">Delete</button></p>`
+            })
+            
+            document.getElementById("output").innerHTML = `${gatherMytodostogether}`
+            gatherMytodostogether = ""
+            document.getElementById("input").value = ""
+            localStorage.setItem("saveMyTodoListFolder", JSON.stringify(myTodoArray))
+        }
+
+
+        let completedArray = []
+
+        function checkbox(chosen){
+            if(document.querySelectorAll("#check-input")[chosen].checked){
+                const completed = myTodoArray.splice(chosen, 1)[0]
+                completedArray.push(completed)
+                displayTodo()
+                showCompleted()
+                //  console.log(completedArray)
+            }
+        }
+
+        
+        function showCompleted(){
+            let gatherCompleted =""
+            completedArray.forEach((completedTask, serialNumber)=>{
+                gatherCompleted += `<div>
+                                        <div> ${serialNumber + 1}.</div>
+                                        <div> ${completedTask.todoInput}</div>
+                                        <button> Delete</button>
+                                    </div>
+                                    `
+            })
+
+            document.getElementById("showCompleted").innerHTML = `${gatherCompleted}`;
+            gatherCompleted =""
+           
+        }
+
+
+        showCompleted()
+        displayTodo()
+        
+    </script>
+</body>
+</html>

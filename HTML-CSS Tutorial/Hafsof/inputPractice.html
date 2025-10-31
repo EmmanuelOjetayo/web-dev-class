@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>
+        /* Final Code: Brand Color #2e6906, Increased Width (550px), Centered, and Responsive */
+        
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Ensures form is vertically centered even if content is short */
+            min-height: 100vh; 
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f8f8; 
+            padding: 20px; 
+            box-sizing: border-box;
+            /* Added text-align center to ensure all content is well-aligned center*/
+            text-align: center; 
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            /* Important for centering form content */
+            align-items: stretch; 
+            
+            background-color: #ffffff; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 40px; /* Increased internal padding */
+            border-radius: 8px;
+            width: 100%;
+            max-width: 550px; /* Increased Width to 550px */
+            /* Ensure form itself is centered within the body's flex container */
+            margin: 0 auto; 
+            
+            /* Reset text-align for form contents to left, except h2 */
+            text-align: left; 
+        }
+       
+        h2 {
+            color: #2e6906; /* Brand Color */
+            text-align: center; /* Heading remains centered */
+            margin-top: 0;
+            margin-bottom: 30px; 
+            font-weight: 600;
+        }
+        
+        label {
+            margin-bottom: 5px;
+            font-weight: 600;
+            color: #333333; 
+        }
+        
+        input:not([type="radio"]), select {
+            padding: 14px; /* Slightly increased padding */
+            width: calc(100% - 28px); /* Full width minus padding */
+            border-radius: 4px;
+            border: 1px solid #cccccc; 
+            margin-bottom: 25px; /* Increased margin below inputs */
+            font-size: 16px;
+            box-sizing: border-box;
+            outline-color: #2e6906; 
+            transition: border-color 0.3s ease;
+        }
+
+        input:not([type="radio"]):focus, select:focus {
+            border-color: #2e6906; 
+        }
+        
+        /* Styling for the radio button group */
+        .radio-group {
+            display: flex;
+            gap: 30px; /* Increased gap */
+            margin-bottom: 25px;
+            align-items: center;
+        }
+        
+        .radio-group label {
+            font-weight: normal; 
+            /* Ensure radio inputs are correctly sized and positioned */
+            display: flex;
+            align-items: center;
+        }
+        
+        .radio-group input[type="radio"] {
+            margin-right: 8px;
+            /* Reset specific input styles for radio buttons */
+            width: auto; 
+            padding: 0;
+            margin-bottom: 0;
+        }
+
+        button {
+            padding: 14px 20px;
+            border-radius: 4px;
+            border: none;
+            font-weight: 600;
+            color: #fff;
+            background-color: #2e6906; /* Brand Color */
+            cursor: pointer;
+            margin-top: 15px;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #225105; /* Darker shade for hover */
+        }
+        
+        button:active {
+            transform: scale(0.99);
+        }
+
+        /* Media Query for Mobile Devices (max-width: 480px) */
+        @media (max-width: 480px) {
+            
+            body {
+                padding: 10px; 
+            }
+
+            form {
+                max-width: 100%; 
+                padding: 20px; 
+                box-shadow: none; 
+                border-radius: 0; 
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            input:not([type="radio"]), select, button {
+                padding: 16px; /* Larger touch targets for mobile */
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="form-container">
+        <form>
+            <h2>Sign Up</h2>
+            
+            <label for="full-name">Full Name:</label>
+            <input type="text" id="fullname" placeholder="e.g John Doe">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="e.g johndoe34@example.com">
+            
+            <label>Gender</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="male"> Male</label>
+            </div>
+            
+            <label for="country">Select your country</label>
+            <select id="country" name="country">
+                <option value="" selected disabled>-- Select your country --</option>
+                <option value="Nigeria">Nigeria</option>
+                <option value="Canada">Canada</option>
+                <option value="New Zealand">New Zealand</option>
+                <option value="North Korea">North Korea</option>
+                <option value="Russia">Russia</option>
+                <option value="Israel">Israel</option>
+                <option value="Saudi Arabia">Saudi Arabia</option>
+                <option value="USA">USA</option>
+                <option value="South Korea">South Korea</option>
+            </select>
+
+            <label for="password">Create a password</label>
+            <input type="password" id="password" placeholder="Min. 8 characters">
+
+            <label for="confirm-password">Confirm password</label>
+            <input type="password" id="confirm-password" placeholder="Re-enter password">
+            
+            <button type="submit" onclick="submit()">Submit</button>
+        </form>
+    </div>
+
+    <script>
+        
+        function submit(){
+            const fullName = document.getElementById("fullname").value
+            alert(fullName)
+        }
+    </script>
+</body>
+</html>

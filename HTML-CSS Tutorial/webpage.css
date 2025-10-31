@@ -1,0 +1,36 @@
+
+h1{
+    text-align: center;
+    color:purple
+}
+p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.see-you{
+    font-size: 20px;
+    background-color: lightblue;
+}
+#welcome{
+    text-align: right;
+    font-weight: bolder;
+}
+span{
+    font-weight:bold;
+}
+button{
+    border:none; /* REMOVE BORDER */
+    padding: 10px 20px ; /* GIVE SPACE INSIDE*/
+    margin: 5px; /* GIVE SPACE AROUND*/
+    border-radius: 10px;
+    color:white;
+    cursor: pointer;
+}
+img{
+    width:600px;
+    height: 500px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html  Formatting</title>
+    <style>
+        table{
+            border-collapse: collapse;
+            width:100%;
+        }
+        th, td{
+            border-collapse: collapse;
+            border:1px solid black;
+        }
+        p{
+            color:white;
+            background-color: blue;
+        }
+        button{
+            background-color:rgb(75, 3, 3);
+            color:white;
+            border:1px solid black;
+            border-radius: 5px;
+            padding:10px 25px;
+            font-size: 16px;
+        }
+        #underlinedParagraph{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h3>HTML FORMATTING</h3>
+   <p><i>My Name is <strong>Emmanuel Ojetayo</strong>,<br> <br> I want here to <b> learn</b> Web Development  </i> </p> 
+   <p>My passion is becoming a <del>Full stack</del> <ins>Backend</ins> developer</p>
+
+   <p>Money is <em> not</em> my <mark>top</mark>  priority</p> 
+    <p> I want to be a <small>great</small> developer</p>
+    <p> I want to be a <big>great</big> developer</p>
+    <p>1011 <sub>2</sub></p>
+    <p>H<sub>2</sub>O</p>
+    <p>5 <sup>2</sup></p>
+    <p>E = mc<sup>2</sup></p>
+    <p id="underlinedParagraph">This is <u>underlined</u> text</p>
+   
+   <!--This is an address block used to write letters--> 
+    <address> 
+        Emmmanuel Ojetayo <br>
+        Lane 2, hafsof estate, <br>
+        P.O.BOX 1234   <br>
+        Lagos, Nigeria <br>
+         22th Sept, 2025 
+    </address>
+    <hr>
+    How to use the <code> &lt;code&gt; </code> tag in HTML
+    <hr>
+    <pre>
+        This is a preformatted text block.
+        It preserves both spaces and line breaks.
+        Useful for displaying code snippets or ASCII art.   
+    </pre>
+    <cite>Hunt Show</cite>
+    <hr>
+    <div id="displayResult"></div>
+    <bdo dir="rtl">This text will be displayed from right to left. because it was set to start from the right to left</bdo>
+
+    <!--This footer will show at the bottom of the page-->
+    <footer>
+        &copy; 2024 Emmmanuel &nbsp; &nbsp;  &nbsp; Ojetayo
+    </footer>
+
+    <table>
+        <tr>
+             <!-- this is table row -->
+            <th>S/N</th>
+            <th>Full Name</th>
+            <th>Phone Number</th>
+            <th>Email Address</th>
+        </tr>
+        <tr>
+            <td>1.</td>
+            <td>John Maxwell</td>
+            <td> 0901234567</td>
+            <td>johnmax12@gmail.com</td>
+        </tr>
+        <tr>
+            <td>2.</td>
+            <td>Donald Trump</td>
+            <td> 0906523438</td>
+            <td>trumpdon@gmail.com</td>
+        </tr>
+        <tr>
+            <td>3.</td>
+            <td>Tinubu Buhari</td>
+            <td> 07089243647</td>
+            <td>tibuhar61@gmail.com</td>
+        </tr>
+        
+    </table>
+
+    <ol>
+        <li>Rice</li>
+        <li>Eba</li>
+        <li>Beans</li>
+        <li>Bread</li>
+    </ol>
+    <ul>
+        <li>Rice</li>
+        <li>Eba</li>
+        <li>Beans</li>
+        <li>Fufu</li>
+    </ul>
+
+    <button>Join us </button>
+    <button>Follow us on X</button>
+    <button>Subscribe to our Youtube Channel</button>
+    <button>Chat with our AI</button>
+
+    <script>
+        document.title = "Javascript DOM"
+        document.getElementById("underlinedParagraph").innerHTML = "i am now a changed paragraph"
+        let myNum = 5 *5;
+        document.getElementById('displayResult').innerHTML = 3
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+body{
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow-x:hidden ;
+}
+#header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(180, 28, 180, 0.87);
+    position:fixed;
+    width:100%;
+    top: 0;
+    height:60px;
+}
+h3{
+    flex:1;
+    color: white;
+    font-size: 2rem;
+}
+nav ul{
+    display:flex;
+    list-style: none;
+}
+img{
+    margin: 0;
+    width:80px;
+}
+li{
+    margin: 20px;
+    background-color: rgb(240, 69, 69);
+    padding:5px;
+    border-radius: 5px;
+}
+li:hover{
+    border: 1px solid black;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.info{
+    text-align: center;
+    font-size:24px;
+    padding-bottom: 50px;
+    margin-top: 60px;
+}
+#viewMore-btn{
+    background-color:rgba(180, 28, 180, 0.87) ;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.projects{
+    display: flex;
+}
+.container{
+   display: flex; 
+   justify-content: space-around;
+    gap:20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.box{
+    flex-grow: 1;
+    min-width:300px;
+    max-width:400px;
+    height:300px;
+    box-shadow: 0 1px 3px ;
+    background-color: white;
+}
+#project-title{
+    text-align: center;
+}
+
+.about, .contact {
+    width: 100%;
+    padding: 30px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* softer & deeper shadow */
+    color: white;
+    background: rgb(41, 177, 7);
+    margin: 20px 0;
+    border-radius: 10px; /* rounded corners for modern look */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about:hover, .contact:hover {
+    /*transform: translateY(-5px);*/
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); 
+}
+
+.contact {
+    background: linear-gradient(135deg, purple, rgb(100, 0, 150)); 
+    height: auto; 
+    padding: 40px 20px;
+}
+
+
+input, textarea {
+    display: block;
+    padding: 12px 15px;
+    width: 90%; 
+    max-width: 500px;
+    border-radius: 8px;
+    margin: 15px auto;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    font-size: 1rem;
+    outline: none;
+    /*transition: border 0.3s ease, box-shadow 0.3s ease;*/
+}
+
+/*input:focus, textarea:focus {
+    border-color: rgb(255, 183, 0);
+    box-shadow: 0 0 8px rgba(255, 183, 0, 0.7);
+}*/
+
+/* Send Button */
+#send {
+    display: block;
+    margin: 20px auto;
+    color: white;
+    background: linear-gradient(135deg, rgb(255, 183, 0), rgb(220, 150, 0));
+    border: none;
+    border-radius: 30px;
+    width: 50%;
+    max-width: 250px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    /*transition: background 0.3s ease, transform 0.2s ease;*/
+}
+
+/*#send:hover {
+    background:  rgb(255, 200, 50);
+}*/

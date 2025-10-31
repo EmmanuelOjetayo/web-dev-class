@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess | Color Changer</title>
+    <style>
+        body{
+            min-height:100vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        #container{
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.09);
+            /* height:300px; */
+            width:50%;
+            text-align: center;
+            border-radius: 10px;
+            padding:1rem;
+            height: max-content;
+            background-color: white;
+        }
+        h3{
+            font-size:30px;
+            font-weight: bolder;
+
+        }
+        input, button{
+            padding:1rem 2.5rem;
+            border-radius: 5px;
+            border:1px solid orange;
+            outline-color: orange;
+        }
+        button{
+           background-color: orange;
+           color:white;
+
+        }
+        button:hover{
+            cursor:pointer;
+            background-color: rgb(139, 94, 10);
+        }
+        span{
+            color:orangered;
+            font-size:20px;
+            font-weight: bolder;
+        }
+        #showResult{
+            text-align:left;
+            background-color: orangered;
+            border-radius: 5px;
+            padding:10px 5px;
+            margin-top: 20px;
+            color:white;
+            font-size:16px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h3>Guess Game</h3>
+        <p> <span>⚠ </span>Note! your number must be in range of 0-5</p>
+        <input type="number" id="inputNumber" >
+        <button type="submit" id="submit" onclick="check()">Check</button>
+        <div id="showResult"></div>
+    </div>
+
+
+    <script>
+        let result =""
+        const check = ()=>{
+            //Get the input value
+            let inputNumber = Number(document.getElementById("inputNumber").value);
+            // let secretNumber = 20; // Here is the secret number
+
+            let secretNumber = Math.floor(Math.random()*5)
+            console.log(secretNumber)
+            
+            // Check whether the input number is right or wrong
+            if(secretNumber === inputNumber){
+                result = `
+                    <div>
+                        <p>Computer : ${secretNumber} </p>
+                        <p>You : ${inputNumber} </p>
+                        <p>😍🙌🥰You got it right</p>
+                    </div>`
+            }else{
+                result = `
+                    <div>
+                        <p>Computer : ${secretNumber}  </p>
+                        <p>You : ${inputNumber} </p>
+                    <p>🤣🤣🤣 Oops!, Try Again</p>
+                   </div>`
+            }
+            document.getElementById("showResult").innerHTML = result
+            document.getElementById("inputNumber").value =""
+            result=""
+        }
+
+        document.addEventListener("keydown", (e)=>{
+            if (e.key === "Enter"){
+                 e.preventDefault();
+                check()
+                
+            }
+        })
+        function colorChanger(){
+            colors =["green", "white", "orange", "purple", "blue", "orangered", "pink"];
+            document.body.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)]
+            
+        }
+        setInterval(colorChanger , 3000)
+    </script>
+</body>
+</html>

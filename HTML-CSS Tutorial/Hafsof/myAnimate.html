@@ -1,0 +1,86 @@
+<!Doctype HTML>
+<html>
+    <head>
+        <meta name="viewport" content= "device-width" initial-scale="1.0">
+        <title>My Animation</title>
+        <style>
+            body{
+                display:flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: lightgrey;
+                font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            div{
+                background-color: green;
+                animation: changeColor 2s  1s infinite forwards ease-in;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.9);
+                width:200px;
+                height:200px;
+                border-radius: 50%;
+            }
+            h1{
+                animation: moveUpandDown 3s  1s 2 forwards ease;
+                text-align:center;
+            }
+            p{
+                text-align: center;
+                font-size:20px;
+                animation: moveInFromLeft 2s  1s 1 forwards ease-in-out;
+            }
+            @keyframes moveInFromLeft {
+                from{
+                    transform:translateX(-300px);
+                }
+                to{
+                    transform: translateX(0);
+                }
+            }
+
+            @keyframes moveUpandDown {
+                0%{
+                    transform:translateY(-50px) ;
+                }
+                50%{
+                    transform: translateY(0px);
+                }
+                70%{
+                    transform:translateY(-30px);
+                }
+                100%{
+                    transform:translateY(0)
+                }
+                
+            }
+            @keyframes changeColor {
+                0%{
+                   background-color: red; 
+                }
+                20%{
+                    background-color: yellow;
+                }
+                50%{
+                    background-color: orange;
+                }
+                60%{
+                    background-color: black;
+                }
+                80%{
+                    background-color: pink;
+                }
+                95%{
+                    background-color:rgb(235, 109, 6);
+                }
+                to{
+                    background-color:blue;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to my awesome garden</h1>
+        <p>I am happy to have you my dear visitors</p>
+        <div></div>
+    </body>
+</html>

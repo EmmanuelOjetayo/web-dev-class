@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Emmanuel Ojetayo</title>
+  <style>
+    /* ---------- GLOBAL STYLES ---------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      overflow-x: hidden;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ---------- HEADER ---------- */
+    .header {
+      background-color: rgb(121, 15, 219);
+      color: white;
+      padding: 15px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav img {
+      width: 90px;
+      height: auto;
+    }
+
+    nav h3 {
+      font-size: 28px;
+      margin-left: 10px;
+      flex-grow: 1;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      flex-wrap: wrap;
+      font-size: 18px;
+      gap: 25px;
+    }
+
+    nav ul li {
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li:hover {
+      color: #ffd700;
+    }
+
+    /* ---------- MAIN CONTENT ---------- */
+    .main-content {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    #my-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+      object-fit: cover;
+      border: 4px solid rgb(121, 15, 219);
+    }
+
+    .main-content h2 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .main-content p {
+      font-size: 18px;
+      margin-bottom: 40px;
+      color: #666;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skills h3 {
+      text-align: left;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .skills ul {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .skills ul li {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .skills ul li img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .projects {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .projects h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-align: left;
+    }
+
+    #container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      justify-items: center;
+    }
+
+    .project-card {
+      width: 100%;
+      max-width: 320px;
+      height: 180px;
+      background-color: white;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+      font-size: 18px;
+      transition: all 0.3s ease;
+      padding: 15px;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(121, 15, 219, 0.3);
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+      background-color: rgb(121, 15, 219);
+      color: white;
+      font-size: 18px;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+    }
+
+    /* ---------- RESPONSIVENESS ---------- */
+    @media (max-width: 992px) {
+      nav h3 {
+        font-size: 24px;
+      }
+
+      .main-content h2 {
+        font-size: 32px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        margin-top: 10px;
+      }
+
+      .skills h3, .projects h3 {
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #my-pic {
+        width: 120px;
+        height: 120px;
+      }
+
+      .main-content h2 {
+        font-size: 26px;
+      }
+
+      .main-content p {
+        font-size: 16px;
+      }
+
+      .project-card {
+        height: 150px;
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="header">
+    <nav>
+      <img src="port.png" alt="logo">
+      <h3>LivingSpring</h3>
+      <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Projects</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+  </section>
+
+  <section class="main-content">
+    <img id="my-pic" src="malepic.jpg" alt="My Picture">
+    <h2>Emmanuel Ojetayo</h2>
+    <p>Aspiring Full Stack Web Developer</p>
+
+    <div class="skills">
+      <h3>Skills</h3>
+      <ul>
+        <li><img src="HTMLIcon .jpg" alt="HTML"><p>HTML</p></li>
+        <li><img src="css.jpg" alt="CSS"><p>CSS</p></li>
+        <li><img src="javascriptIcons.jpg" alt="JavaScript"><p>JavaScript</p></li>
+        <li><img src="react1.jpg" alt="React"><p>React</p></li>
+      </ul>
+    </div>
+
+    <div class="projects">
+      <h3>Projects</h3>
+      <div id="container">
+        <div class="project-card">Birthday Invitation Card</div>
+        <div class="project-card">To-Do List with JavaScript</div>
+        <div class="project-card">To-Do List with React</div>
+        <div class="project-card">Stopwatch App</div>
+        <div class="project-card">Quiz App with Countdown</div>
+        <div class="project-card">CryptoDev Express</div>
+        <div class="project-card">CGPA Calculator</div>
+        <div class="project-card">Food Calculator</div>
+        <div class="project-card">Student Performance & Analysis</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="footer">
+    &copy; LivingSpring 2025. All rights reserved.
+  </section>
+</body>
+</html>
